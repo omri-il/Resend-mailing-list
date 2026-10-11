@@ -217,7 +217,7 @@ All branches parallel from "New Signup" trigger:
 - **Event:** YouTube Live — Gemini Gems in education
 - **Date:** Sunday, March 29, 2026, 20:00-21:00 Israel time
 - **YouTube Live:** https://youtube.com/live/y8xEvEEoVAo
-- **Channel:** עומרי אירם | להיות מורה (UCJL8oq86cIJ2_qfdwcXAV_w)
+- **Channel:** עומרי אירם | בינה בהוראה (UCJL8oq86cIJ2_qfdwcXAV_w)
 - **Signup form:** https://omri-iram.co.il/gems-webinar/
 - **Thank-you page:** https://omri-iram.co.il/gems-webinar/thank-you.html
 - **Email preview:** https://omri-iram.co.il/gems-webinar/email-preview.html
@@ -253,7 +253,7 @@ All branches parallel from "New Signup" trigger:
 
 ## YouTube Bulk Description Updater
 - **n8n workflow ID:** b99qy5w6WaTQ3cPZ
-- **Channel:** עומרי אירם | להיות מורה (UCJL8oq86cIJ2_qfdwcXAV_w)
+- **Channel:** עומרי אירם | בינה בהוראה (UCJL8oq86cIJ2_qfdwcXAV_w)
 - **Credentials:** YouTube OAuth2 API (hello@omri-iram.co.il) on 4 HTTP nodes + Get Channel
 - **How to use:**
   1. Open workflow in n8n
